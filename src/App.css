@@ -1,0 +1,15 @@
+main {
+  padding-inline: clamp(1rem, 5vw, 3rem);
+  padding-block: 3rem;
+}
+
+h1 {
+  font-size: 2rem;
+  color: var(--text-color-heading);
+  margin-block-start: 0;
+  margin-block-end: 0.5rem;
+
+  &:not(:first-child) {
+    margin-block-start: 1.5rem;
+  }
+}

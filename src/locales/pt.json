@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "inicio": "Início",
+    "sobre": "Sobre",
+    "projetos": "Projetos",
+    "contato": "Contato"
+  },
+  "home": {
+    "saudacao": "Olá, sou Product Designer."
+  },
+  "font": {
+    "label": "Fonte"
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "contrast": {
+    "label": "Contraste",
+    "normal": "Normal",
+    "high": "Alto"
+  },
+  "controls": {
+    "title": "Controles",
+    "closeLabel": "Fechar menu",
+    "openLabel": "Abrir menu de controles",
+    "language": "Idioma"
+  }
+}

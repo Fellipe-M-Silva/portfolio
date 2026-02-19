@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "inicio": "Home",
+    "sobre": "About",
+    "projetos": "Projects",
+    "contato": "Contact"
+  },
+  "home": {
+    "saudacao": "Hello, I'm a Product Designer."
+  },
+  "font": {
+    "label": "Font"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "contrast": {
+    "label": "Contrast",
+    "normal": "Normal",
+    "high": "High"
+  },
+  "controls": {
+    "title": "Controls",
+    "closeLabel": "Close menu",
+    "openLabel": "Open controls menu",
+    "language": "Language"
+  }
+}
